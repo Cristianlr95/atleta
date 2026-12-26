@@ -107,6 +107,7 @@ http://localhost:8080/api/v1
 ```
 
 ## Documentacion relacionada
+- [Roadmap de integración y validación (26/12/2026)](docs/roadmap-integracion-2026-12-26.md)
 - [Despliegue beta: Cloudflare Pages + Render + Neon](docs/beta-deployment.md)
 - [README del frontend](atleta-app/README.md)
 - [README del backend](atleta-server/README.md)
@@ -130,20 +131,14 @@ Proyecto en desarrollo avanzado. Los flujos principales de autenticacion, perfil
 - Docker para backend y frontend.
 
 ## Funcionalidades en desarrollo o parciales
-- Social hub en frontend: existe codigo, pero no esta conectado como ruta principal activa.
+- Social hub activo: flujos de amistad e invitaciones integrados; entrega push remota queda pendiente de su contrato y proveedor.
 - Google auth en frontend: hay CTA, pero no flujo completo implementado.
 - Push remoto y badge server-side: infraestructura parcial.
-- Automatizaciones temporales de partidos: dependen de lecturas, falta scheduler dedicado.
-- Autorizacion fina por identidad y dominio: requiere hardening.
+- Automatizaciones de partidos: validar configuración y funcionamiento del scheduler en el entorno objetivo.
+- Autorización: mantener regresiones de permisos, concurrencia y aislamiento de sesiones.
 
-## Proximas mejoras
-- Consolidar historial de partidos.
-- Separar responsabilidades de servicios grandes en backend.
-- Rehabilitar o retirar el modulo social.
-- Versionar formulas de rating y XP.
-- Agregar jobs programados para inicio, expiracion y recordatorios.
-- Ampliar pruebas E2E e integracion.
-- Endurecer seguridad de sesion, CORS, secretos y exposicion de Swagger/Actuator.
+## Próximas mejoras
+Ver [roadmap de integración vigente](docs/roadmap-integracion-2026-12-26.md). Priorizar validación física Android, comprobación autenticada de beta, operación segura de notificaciones y verificación de datos competitivos antes de ampliar funcionalidades.
 
 ## Valor profesional del proyecto
 Atleta demuestra capacidad para construir un producto full-stack con dominio real, reglas de negocio complejas y comunicacion frontend-backend. El proyecto evidencia experiencia en Angular/Ionic, Spring Boot, seguridad JWT/OAuth, modelado relacional, migraciones, arquitectura modular, testing, documentacion tecnica y preparacion para despliegue.
